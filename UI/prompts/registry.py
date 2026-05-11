@@ -1,0 +1,7 @@
+from .templates import DOCUMENT_CLASSIFICATION_PROMPT, REVIEWER_CHAT_PROMPT, RULE_CHECK_PROMPT
+
+PROMPT_REGISTRY = {
+    "document_classification": DOCUMENT_CLASSIFICATION_PROMPT,
+    "rule_check": RULE_CHECK_PROMPT,
+    "reviewer_chat": REVIEWER_CHAT_PROMPT,
+}

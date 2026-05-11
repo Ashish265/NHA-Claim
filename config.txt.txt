@@ -1,0 +1,5 @@
+Ministral 3B
+Ministral 8B
+Nemotron Nano 30B
+Gemma 3 12B
+Gemma 3 4B
